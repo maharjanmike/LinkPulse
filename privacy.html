@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - LinkPulse</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1 { border-bottom: 1px solid #eaeaea; padding-bottom: 10px; }
+        h2 { margin-top: 30px; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for LinkPulse</h1>
+    
+    <p><strong>Last Updated:</strong> <script>document.write(new Date().toLocaleDateString())</script></p>
+
+    <p>LinkPulse is a browser extension that checks for broken links. We respect your privacy and do not collect user data.</p>
+
+    <h2>Data Collection</h2>
+    <p>LinkPulse <strong>does not</strong> collect, store, or transmit any personal data, browsing history, or analytics.</p>
+
+    <h2>How it Works</h2>
+    <p>When you click "Scan Page":</p>
+    <ul>
+        <li>The extension reads the links (<code>&lt;a&gt;</code> tags) on the current tab.</li>
+        <li>It performs HTTP requests (HEAD/GET) from your browser directly to those links to check their status.</li>
+        <li>These requests happen locally on your device. No data is sent to our servers.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+        <li><strong>activeTab:</strong> Used to read links from the specific page you are scanning.</li>
+        <li><strong>scripting:</strong> Used to count and find links on the page.</li>
+        <li><strong>host_permissions (all_urls):</strong> Required to send requests to the links found on the page to verify if they are working.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>If you have any questions, please contact us via the Chrome Web Store support section.</p>
+</body>
+</html>
